@@ -14,3 +14,4 @@ Live demo: https://ubiquitous-pegasus-a0a2c8.netlify.app/
 - Build raft and reach the shore to escape
 
 Best played in landscape mode.
+when you click whether portrait or horizontal it will start 
